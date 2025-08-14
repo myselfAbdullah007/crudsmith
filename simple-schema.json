@@ -1,0 +1,8 @@
+{
+  "name": "User",
+  "fields": {
+    "name": "string",
+    "email": "string",
+    "age": "number"
+  }
+} 

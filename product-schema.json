@@ -1,0 +1,32 @@
+{
+  "name": "Product",
+  "fields": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "number",
+      "required": true
+    },
+    "description": "string",
+    "category": {
+      "type": "string",
+      "ref": "Category"
+    },
+    "inStock": {
+      "type": "boolean",
+      "default": true
+    },
+    "tags": {
+      "type": "array"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "createdAt": {
+      "type": "date",
+      "default": "Date.now"
+    }
+  }
+} 
